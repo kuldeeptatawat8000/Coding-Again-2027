@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  background: #252323;
+  color: #fff;
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+form h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 2rem;
+  color: wheat;
+  /* text-transform: uppercase; */
+  text-decoration: underline;
+}
+
+form {
+  /* width: 50%; */
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid rgb(91, 81, 81);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form input {
+  width: 300px;
+  height: 38px;
+  background-color: transparent;
+  border: 1px solid rgb(114, 107, 107);
+  padding: 5px;
+  border-radius: 5px;
+  text-transform: capitalize;
+  outline: none;
+  color: white;
+  font-size: 1rem;
+}
+
+form textarea {
+  width: 300px;
+  height: 38px;
+  background-color: transparent;
+  border: 1px solid rgb(114, 107, 107);
+  padding: 5px;
+  border-radius: 5px;
+  text-transform: capitalize;
+  outline: none;
+  color: white;
+  font-size: 1rem;
+}
+
+#submit {
+  background-color: rgb(10, 52, 10);
+  cursor: pointer;
+  border: none;
+  color: white;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+}
+
+.cards {
+  margin-top: 40px;
+  width: 60%;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.card {
+  width: 220px;
+  /* background-color: aqua; */
+  background-color: #3d3b3b;
+  height: 220px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(138, 140, 143);
+  gap: 5px;
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card h1 {
+  font-size: 1.4rem;
+  color: rgb(168, 171, 176);
+}
+
+.card h2 {
+  color: rgb(168, 171, 176);
+  font-size: 1.2rem;
+}
+
+button {
+  border: 1px solid rgb(28, 24, 24);
+  padding: 5px 20px;
+  font-size: 1rem;
+  margin-top: 5px;
+  border-radius: 4px;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  
+}
+
+button:hover{
+  border: 1px solid rgb(28, 24, 24);
+  background-color: #252323;
+  color: wheat;
+}
