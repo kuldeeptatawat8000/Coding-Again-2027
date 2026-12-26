@@ -1,81 +1,60 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
 /* =================================
    PEOPLEHUB - DARK ONLY THEME
 ================================= */
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: "Inter", sans-serif;
-}
+
 :root {
   color-scheme: dark;
 
-  /* Brand */
   --brand: #111827;
   --accent: #d9f24a;
 
-  /* Backgrounds */
   --background: #0b1120;
   --surface: #111827;
   --surface-elevated: #172033;
   --surface-hover: #202c42;
 
-  /* Text */
   --foreground: #f8fafc;
   --muted: #94a3b8;
   --text-soft: #cbd5e1;
 
-  /* Borders */
   --border: #263449;
 
-  /* Sidebar */
   --sidebar: #080e1a;
   --sidebar-hover: #1c293b;
 
-  /* Status */
   --success: #22c55e;
   --danger: #ef4444;
   --warning: #f59e0b;
   --info: #3b82f6;
 
-  /* Charts */
   --chart-1: #d9f24a;
   --chart-2: #818cf8;
   --chart-3: #38bdf8;
   --chart-4: #f472b6;
   --chart-5: #a78bfa;
 
-  /* Layout */
   --sidebar-width: 260px;
   --header-height: 76px;
   --content-max-width: 1600px;
 
-  /* Spacing */
   --page-padding: 32px;
   --card-padding: 24px;
 
-  /* Borders */
   --radius-card: 14px;
   --radius-button: 9px;
   --radius-input: 9px;
 
-  /* Shadows */
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.18);
 
-  /* Animation */
   --transition: 0.25s ease;
 }
-
-/* =================================
-   TAILWIND CUSTOM THEME
-================================= */
 
 @theme inline {
   --font-sans: "Inter", sans-serif;
 
+  --color-brand: var(--brand);
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-elevated: var(--surface-elevated);
@@ -107,14 +86,9 @@
   --radius-input: 9px;
 }
 
-/* =================================
-   GLOBAL STYLES
-================================= */
-
 @layer base {
   * {
     @apply border-border;
-    @apply font-sans;
   }
 
   html {
@@ -122,8 +96,7 @@
   }
 
   body {
-    @apply bg-background text-foreground font-sans;
-    min-height: 100vh;
+    @apply min-h-screen bg-background font-sans text-foreground;
   }
 
   button {
