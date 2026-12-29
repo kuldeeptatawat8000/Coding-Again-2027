@@ -1,60 +1,78 @@
 @import "tailwindcss";
 
-/* =================================
-   PEOPLEHUB - DARK ONLY THEME
-================================= */
+/* =========================================
+   PEOPLEHUBS - DARK ADMIN DASHBOARD THEME
+========================================= */
 
 :root {
   color-scheme: dark;
 
+  /* BRAND COLORS */
   --brand: #111827;
   --accent: #d9f24a;
 
+  /* BACKGROUND COLORS */
   --background: #0b1120;
   --surface: #111827;
   --surface-elevated: #172033;
   --surface-hover: #202c42;
 
+  /* TEXT COLORS */
   --foreground: #f8fafc;
   --muted: #94a3b8;
   --text-soft: #cbd5e1;
 
+  /* BORDER */
   --border: #263449;
 
+  /* SIDEBAR */
   --sidebar: #080e1a;
-  --sidebar-hover: #1c293b;
+  --sidebar-hover: #d2f611;
 
+  /* STATUS COLORS */
   --success: #22c55e;
   --danger: #ef4444;
   --warning: #f59e0b;
   --info: #3b82f6;
 
+  /* CHART COLORS */
   --chart-1: #d9f24a;
   --chart-2: #818cf8;
   --chart-3: #38bdf8;
   --chart-4: #f472b6;
   --chart-5: #a78bfa;
 
+  /* LAYOUT */
   --sidebar-width: 260px;
   --header-height: 76px;
   --content-max-width: 1600px;
 
+  /* SPACING */
   --page-padding: 32px;
   --card-padding: 24px;
 
+  /* BORDER RADIUS */
   --radius-card: 14px;
   --radius-button: 9px;
   --radius-input: 9px;
 
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.18);
+  /* SHADOW */
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.25);
 
+  /* TRANSITION */
   --transition: 0.25s ease;
 }
+
+/* =========================================
+   TAILWIND CSS V4 THEME
+========================================= */
 
 @theme inline {
   --font-sans: "Inter", sans-serif;
 
   --color-brand: var(--brand);
+  --color-accent: var(--accent);
+
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-elevated: var(--surface-elevated);
@@ -65,7 +83,6 @@
   --color-soft: var(--text-soft);
 
   --color-border: var(--border);
-  --color-accent: var(--accent);
 
   --color-sidebar: var(--sidebar);
   --color-sidebar-hover: var(--sidebar-hover);
@@ -86,6 +103,10 @@
   --radius-input: 9px;
 }
 
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
 @layer base {
   * {
     @apply border-border;
@@ -97,6 +118,7 @@
 
   body {
     @apply min-h-screen bg-background font-sans text-foreground;
+    margin: 0;
   }
 
   button {
@@ -108,4 +130,31 @@
   textarea {
     @apply font-sans;
   }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--background);
+  }
+}
+
+/* =========================================
+   CUSTOM SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-hover);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
 }

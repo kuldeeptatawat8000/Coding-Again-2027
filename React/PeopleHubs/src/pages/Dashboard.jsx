@@ -5,11 +5,11 @@ import Sidebar from "../../../PeopleHubs/src/components/layout/Sidebar";
 const Dashboard = () => {
   return (
     <>
-      <section className="w-full h-screen flex justify-center items-center">
-        <div className="w-1/2 h-full bg-amber-300">
+      <section className="w-full bg-background m-auto h-screen flex">
+        <div className="w-65 bg-sidebar h-full ">
           <Sidebar />
         </div>
-        <div>
+        <div className="w-full ">
           <Header />
           <DashboardLayout />
         </div>

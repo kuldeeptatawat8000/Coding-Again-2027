@@ -1,10 +1,7 @@
-
 const Header = () => {
   return (
-    <div>
-      Header
-    </div>
-  )
-}
+    <div className="w-full h-[76px] bg-surface text-foreground">Header</div>
+  );
+};
 
-export default Header
+export default Header;
