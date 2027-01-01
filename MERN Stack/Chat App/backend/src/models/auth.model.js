@@ -2,17 +2,23 @@ import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema(
   {
-    clerkId: {
+    username: {
       type: String,
-      required: true,
+      required: [true, "Username is required"],
       unique: true,
-      immutable: true,
       trim: true,
+      lowercase: true,
+      minlength: 3,
+      maxlength: 30,
+      match: [
+        /^[a-z0-9_]+$/,
+        "Username can only contain letters, numbers and underscores",
+      ],
     },
 
     email: {
       type: String,
-      required: true,
+      required: [true, "Email is required"],
       unique: true,
       lowercase: true,
       trim: true,
@@ -23,10 +29,17 @@ const userSchema = new mongoose.Schema(
       ],
     },
 
+    password: {
+      type: String,
+      required: [true, "Password is required"],
+      minlength: 8,
+      select: false,
+    },
+
     fullname: {
       type: String,
-      required: true,
       trim: true,
+      default: "",
       minlength: 2,
       maxlength: 80,
     },
